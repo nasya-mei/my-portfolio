@@ -15,7 +15,7 @@ export default function AboutPage() {
         role="img"
         aria-label="Foto Nasya"
         className="aspect-[4/5] rounded-xl bg-[#E9DDF0] bg-cover bg-center"
-        style={{ backgroundImage: "url(/foto.jpg)" }}
+        style={{ backgroundImage: "url(/Foto.JPG)" }}
       />
       <div>
         <h1 className={`${serif.className} text-4xl sm:text-5xl`}>
