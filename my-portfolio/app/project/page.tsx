@@ -7,8 +7,8 @@ export default function WorkPage() {
   return (
     <section>
       <h1 className={`${serif.className} mb-16 text-4xl sm:text-5xl`}>
-        Desain yang saya buat,<br />
-        <em>dari riset sampai prototipe.</em>
+        Where ideas take shape,<br />
+        <em>from research to prototype..</em>
       </h1>
       <div className="grid gap-10 md:grid-cols-2">
         {PROJECTS.map((p) => (
