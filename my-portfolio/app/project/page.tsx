@@ -17,7 +17,7 @@ export default function WorkPage() {
               role="img"
               aria-label={`Tampilan ${p.title}`}
               className="aspect-[8/5] rounded-xl border border-zinc-200 bg-[#E9DDF0] bg-cover bg-center"
-              style={{ backgroundImage: `url(/work/${p.title.toLowerCase()}.png)` }}
+              style={{ backgroundImage: `url(/project/${p.title.toLowerCase()}.png)` }}
             />
             <h2 className="mt-4 text-lg">{p.subtitle}</h2>
             <p className="text-sm text-zinc-500">{p.title} • {p.role} • {p.year}</p>
