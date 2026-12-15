@@ -59,11 +59,11 @@ export const NOTES = [
   {
     date: "Des 2026",
     title: "People come and go",
-    text: "Kadang  kita sendiri tak sadar, sebenarnya kita dekat",
+    text: "Sometimes, we don't even realize how close we've become.",
   },
   {
     date: "Nov 2026",
-    title: "Karena dari hal kecil pun aku bisa belajar",
-    text: "Hal yang menurutku paling tidak mungkin ternyata bisa jadi hal yang paling terkenang",
+    title: "Even the Little Things Teach Me Something",
+    text: "What once seemed impossible turned out to become one of my most unforgettable memories.",
   },
 ];
