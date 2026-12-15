@@ -20,13 +20,6 @@ export default function LandingPage() {
         <a href={`mailto:${EMAIL}`} className="hover:underline underline-offset-8">Email</a>
       </nav>
 
-      <Link href="/notes#garden" className="mt-10 w-fit underline underline-offset-8">
-        Plant a flower
-      </Link>
-
-      {/* <div aria-hidden className="absolute inset-x-0 bottom-4 flex justify-around text-3xl">
-        <span>🌷</span><span>🌼</span><span>🌸</span><span>🌻</span><span>🪻</span>
-      </div> */}
     </main>
   );
 }
